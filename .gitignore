@@ -1,0 +1,11 @@
+cat > .gitignore << 'EOF'
+# OS files
+.DS_Store
+
+# Editor files
+.vscode/
+*.swp
+
+# Live Server
+.live-server/
+EOF

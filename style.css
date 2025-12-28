@@ -1,0 +1,157 @@
+/* Ubuntu font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 400;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1 {
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 700;
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+h2 {
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 500;
+    color: #667eea;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.upload-section {
+    text-align: center;
+    padding: 20px;
+    border: 2px dashed #667eea;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 500;
+    color: #555;
+    font-size: 16px;
+}
+
+input[type="file"] {
+    margin: 10px 0;
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 14px;
+}
+
+button {
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 500;
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 5px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #5568d3;
+}
+
+#downloadAndroid {
+    background: #3ddc84;
+}
+
+#downloadAndroid:hover {
+    background: #2ec56e;
+}
+
+#downloadiOS {
+    background: #007aff;
+}
+
+#downloadiOS:hover {
+    background: #0066e6;
+}
+
+.results-section {
+    margin-top: 20px;
+}
+
+#stats {
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 400;
+    background: #f0f4ff;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    color: #333;
+    line-height: 1.6;
+}
+
+#stats strong {
+    font-weight: 700;
+}
+
+.download-buttons {
+    text-align: center;
+    margin: 20px 0;
+}
+
+#contactList {
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    background: #fafafa;
+}
+
+.contact-item {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 10px;
+}
+
+.contact-item:last-child {
+    border-bottom: none;
+}
+
+.contact-name {
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 500;
+    color: #667eea;
+    font-size: 16px;
+}
+
+.contact-phone {
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 300;
+    color: #666;
+    margin-top: 5px;
+    font-size: 14px;
+}

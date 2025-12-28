@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Cleaner</title>
+
+    <!-- PWA & theme -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#667eea">
+    <meta name="mobile-web-app-capable" content="yes">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PapaParse for CSV parsing -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Contact Cleaner & Duplicate Remover</h1>
+        
+        <div class="upload-section">
+            <label for="fileInput">Upload CSV or VCF File:</label>
+            <input type="file" id="fileInput" accept=".csv,.vcf" />
+            <button id="processBtn">Process Contacts</button>
+        </div>
+        
+        <div id="results" class="results-section" style="display: none;">
+            <h2>Cleaned Contacts</h2>
+            <p id="stats"></p>
+
+            <div class="download-buttons">
+                <button id="downloadAndroid">Download for Android (VCF 2.1 + CSV)</button>
+                <button id="downloadiOS">Download for iOS (VCF 3.0)</button>
+                <button id="downloadUniversal">Download Universal (VCF 3.0)</button>
+            </div>
+
+            <div id="contactList"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
